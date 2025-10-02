@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ActividadApplication<actividad>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.actividad.ActividadApplication",
+            "projectName": "actividad",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
